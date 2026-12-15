@@ -6,6 +6,7 @@ import org.openqa.selenium.WebElement;
 
 public class BasePage {
 
+    
     public static WebDriver driver;
 
     public void setDriver(WebDriver driver) {
