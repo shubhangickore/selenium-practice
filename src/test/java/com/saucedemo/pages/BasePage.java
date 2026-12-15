@@ -26,6 +26,7 @@ public class BasePage {
         find(locator).click();
     }
 
+    
     public static void delay(int milliseconds) {
         // Demo Purpose
         try {
